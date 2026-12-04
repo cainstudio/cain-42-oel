@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.oel.salts.v1",
+ "committed_at": "2026-11-30T09:39:57Z",
+ "commitment": "99373ac2f70d59b91a4139feecec4986e315362147487b2efa14e5bf916505f1",
+ "note": "sha256 of canonical {'salts': {...}}; salts revealed only after the sealed run."
+}

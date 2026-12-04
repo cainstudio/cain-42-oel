@@ -1,0 +1,22 @@
+{
+ "checks": 249,
+ "failed": 0,
+ "raw": "{\n \"checks\": 249,\n \"failed\": 0,\n \"failures\": [],\n \"verdict\": \"OPEN_ENDED_LINEAGE_SUPPORTED\",\n \"hypotheses\": {\n  \"H1\": true,\n  \"H2\": true,\n  \"H3\": true,\n  \"H4\": true,\n  \"H5\": true,\n  \"H6\": true\n },\n \"decidability\": {\n  \"salt1:A\": \"CONFIRMED\",\n  \"salt1:B\": \"CONFIRMED\",\n  \"salt2:A\": \"CONFIRMED\",\n  \"salt2:B\": \"CONFIRMED\"\n }\n}\n",
+ "returncode": 0,
+ "failures": [],
+ "verdict": "OPEN_ENDED_LINEAGE_SUPPORTED",
+ "hypotheses": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true,
+  "H6": true
+ },
+ "decidability": {
+  "salt1:A": "CONFIRMED",
+  "salt1:B": "CONFIRMED",
+  "salt2:A": "CONFIRMED",
+  "salt2:B": "CONFIRMED"
+ }
+}
